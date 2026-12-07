@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T19:58:37Z",
-  "lastScanAt": "2026-12-07T14:58:35-05:00",
+  "generatedAt": "2026-12-07T20:28:44Z",
+  "lastScanAt": "2026-12-07T15:28:40-05:00",
   "scanDate": "2026-12-07",
   "tickers": [
     "NVDA",
@@ -1031,6 +1031,6 @@
       "flagged_date": "2026-12-07"
     }
   ],
-  "suppressedNoise": 50,
+  "suppressedNoise": 54,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
