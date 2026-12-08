@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T19:28:36Z",
-  "lastScanAt": "2026-12-08T14:28:35-05:00",
+  "generatedAt": "2026-12-08T19:59:29Z",
+  "lastScanAt": "2026-12-08T14:59:23-05:00",
   "scanDate": "2026-12-08",
   "tickers": [
     "NVDA",
@@ -30,6 +30,26 @@
   ],
   "status": "ALERT",
   "alerts": [
+    {
+      "ticker": "NVDA",
+      "type": "put",
+      "strike": 130,
+      "expiry": "2026-12-09",
+      "volume": 54892,
+      "openInterest": 10528,
+      "vol_oi": 5.2,
+      "iv": 74.6,
+      "side_hint": "likely SELL",
+      "underlying": 130.52,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 62,
+        "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-08"
+    },
     {
       "ticker": "NVDA",
       "type": "call",
@@ -206,6 +226,26 @@
         "direction": "bearish",
         "conviction": 70,
         "confidence": 0.37,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-08"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 137,
+      "expiry": "2026-12-09",
+      "volume": 13333,
+      "openInterest": 2531,
+      "vol_oi": 5.3,
+      "iv": 73.4,
+      "side_hint": "likely BUY",
+      "underlying": 130.52,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 76,
+        "confidence": 0.43,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-08"
@@ -989,48 +1029,8 @@
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-08"
-    },
-    {
-      "ticker": "AMD",
-      "type": "put",
-      "strike": 415,
-      "expiry": "2026-12-09",
-      "volume": 3768,
-      "openInterest": 758,
-      "vol_oi": 5,
-      "iv": 84.4,
-      "side_hint": "likely BUY",
-      "underlying": 423.49,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 62,
-        "confidence": 0.38,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-08"
-    },
-    {
-      "ticker": "AMD",
-      "type": "call",
-      "strike": 430,
-      "expiry": "2026-12-09",
-      "volume": 3759,
-      "openInterest": 342,
-      "vol_oi": 11,
-      "iv": 75,
-      "side_hint": "likely SELL",
-      "underlying": 418.715,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 52,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-08"
     }
   ],
-  "suppressedNoise": 24,
+  "suppressedNoise": 26,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
