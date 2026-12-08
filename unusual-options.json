@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T18:28:51Z",
-  "lastScanAt": "2026-12-08T13:28:44-05:00",
+  "generatedAt": "2026-12-08T18:58:42Z",
+  "lastScanAt": "2026-12-08T13:58:38-05:00",
   "scanDate": "2026-12-08",
   "tickers": [
     "NVDA",
@@ -193,6 +193,26 @@
     {
       "ticker": "NVDA",
       "type": "put",
+      "strike": 127,
+      "expiry": "2026-12-09",
+      "volume": 12342,
+      "openInterest": 2351,
+      "vol_oi": 5.2,
+      "iv": 71.7,
+      "side_hint": "likely BUY",
+      "underlying": 131.0417,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 66,
+        "confidence": 0.34,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-08"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "put",
       "strike": 126,
       "expiry": "2026-12-09",
       "volume": 9252,
@@ -326,6 +346,26 @@
         "direction": "bearish",
         "conviction": 62,
         "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-08"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 131,
+      "expiry": "2026-12-11",
+      "volume": 6003,
+      "openInterest": 1135,
+      "vol_oi": 5.3,
+      "iv": 90.2,
+      "side_hint": "likely BUY",
+      "underlying": 131.0417,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 78,
+        "confidence": 0.42,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-08"
@@ -989,48 +1029,8 @@
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-08"
-    },
-    {
-      "ticker": "MU",
-      "type": "put",
-      "strike": 667.5,
-      "expiry": "2026-12-09",
-      "volume": 3554,
-      "openInterest": 138,
-      "vol_oi": 25.8,
-      "iv": 64.1,
-      "side_hint": "likely BUY",
-      "underlying": 666.8001,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 76,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-08"
-    },
-    {
-      "ticker": "AMZN",
-      "type": "put",
-      "strike": 260,
-      "expiry": "2026-12-09",
-      "volume": 3530,
-      "openInterest": 366,
-      "vol_oi": 9.6,
-      "iv": 30.6,
-      "side_hint": "likely SELL",
-      "underlying": 260.17,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 60,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-08"
     }
   ],
-  "suppressedNoise": 18,
+  "suppressedNoise": 22,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
