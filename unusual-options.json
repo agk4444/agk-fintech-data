@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T14:59:07Z",
-  "lastScanAt": "2026-12-11T09:59:00-05:00",
+  "generatedAt": "2026-12-11T15:28:38Z",
+  "lastScanAt": "2026-12-11T10:28:35-05:00",
   "scanDate": "2026-12-11",
   "tickers": [
     "NVDA",
@@ -30,6 +30,46 @@
   ],
   "status": "ALERT",
   "alerts": [
+    {
+      "ticker": "NVDA",
+      "type": "put",
+      "strike": 124,
+      "expiry": "2026-12-11",
+      "volume": 47560,
+      "openInterest": 6391,
+      "vol_oi": 7.4,
+      "iv": 46.3,
+      "side_hint": "likely BUY",
+      "underlying": 125.0753,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 68,
+        "confidence": 0.38,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-11"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 125,
+      "expiry": "2026-12-11",
+      "volume": 30498,
+      "openInterest": 4078,
+      "vol_oi": 7.5,
+      "iv": 49.4,
+      "side_hint": "likely BUY",
+      "underlying": 125.0753,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-11"
+    },
     {
       "ticker": "NVDA",
       "type": "put",
@@ -86,6 +126,66 @@
         "direction": "bearish",
         "conviction": 71,
         "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-11"
+    },
+    {
+      "ticker": "META",
+      "type": "call",
+      "strike": 680,
+      "expiry": "2026-12-11",
+      "volume": 15906,
+      "openInterest": 3018,
+      "vol_oi": 5.3,
+      "iv": 24.8,
+      "side_hint": "likely BUY",
+      "underlying": 675.5,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 77,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-11"
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "put",
+      "strike": 262.5,
+      "expiry": "2026-12-11",
+      "volume": 8542,
+      "openInterest": 688,
+      "vol_oi": 12.4,
+      "iv": 41.4,
+      "side_hint": "likely BUY",
+      "underlying": 265.81,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 68,
+        "confidence": 0.41,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-11"
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "call",
+      "strike": 270,
+      "expiry": "2026-12-11",
+      "volume": 8059,
+      "openInterest": 724,
+      "vol_oi": 11.1,
+      "iv": 26.8,
+      "side_hint": "likely BUY",
+      "underlying": 265.81,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.45,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-11"
@@ -211,6 +311,6 @@
       "flagged_date": "2026-12-11"
     }
   ],
-  "suppressedNoise": 1,
+  "suppressedNoise": 6,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
