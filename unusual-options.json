@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:58:37Z",
-  "lastScanAt": "2026-12-14T11:58:35-05:00",
+  "generatedAt": "2026-12-14T17:28:38Z",
+  "lastScanAt": "2026-12-14T12:28:36-05:00",
   "scanDate": "2026-12-14",
   "tickers": [
     "NVDA",
@@ -391,6 +391,26 @@
       "flagged_date": "2026-12-14"
     },
     {
+      "ticker": "META",
+      "type": "call",
+      "strike": 680,
+      "expiry": "2026-12-14",
+      "volume": 9510,
+      "openInterest": 1033,
+      "vol_oi": 9.2,
+      "iv": 31.4,
+      "side_hint": "likely BUY",
+      "underlying": 662.01,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 78,
+        "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-14"
+    },
+    {
       "ticker": "AMD",
       "type": "call",
       "strike": 430,
@@ -531,6 +551,6 @@
       "flagged_date": "2026-12-14"
     }
   ],
-  "suppressedNoise": 25,
+  "suppressedNoise": 34,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
