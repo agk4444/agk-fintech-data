@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T18:29:02Z",
-  "lastScanAt": "2026-12-16T13:29:01-05:00",
+  "generatedAt": "2026-12-16T18:58:49Z",
+  "lastScanAt": "2026-12-16T13:58:48-05:00",
   "scanDate": "2026-12-16",
   "tickers": [
     "NVDA",
@@ -591,6 +591,66 @@
       "flagged_date": "2026-12-16"
     },
     {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 120,
+      "expiry": "2026-12-24",
+      "volume": 7514,
+      "openInterest": 578,
+      "vol_oi": 13,
+      "iv": 55.9,
+      "side_hint": "likely BUY",
+      "underlying": 122.205,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 82,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-16"
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "call",
+      "strike": 267.5,
+      "expiry": "2026-12-16",
+      "volume": 7504,
+      "openInterest": 0,
+      "vol_oi": 99,
+      "iv": 10.4,
+      "side_hint": "likely BUY",
+      "underlying": 265.425,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 62,
+        "confidence": 0.38,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-16"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 119,
+      "expiry": "2026-12-18",
+      "volume": 7339,
+      "openInterest": 1480,
+      "vol_oi": 5,
+      "iv": 48.2,
+      "side_hint": "likely BUY",
+      "underlying": 122.205,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-16"
+    },
+    {
       "ticker": "GOOGL",
       "type": "call",
       "strike": 265,
@@ -691,6 +751,6 @@
       "flagged_date": "2026-12-16"
     }
   ],
-  "suppressedNoise": 47,
+  "suppressedNoise": 54,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
