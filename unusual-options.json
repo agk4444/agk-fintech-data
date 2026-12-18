@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T19:28:40Z",
-  "lastScanAt": "2026-12-18T14:28:38-05:00",
+  "generatedAt": "2026-12-18T19:58:42Z",
+  "lastScanAt": "2026-12-18T14:58:39-05:00",
   "scanDate": "2026-12-18",
   "tickers": [
     "NVDA",
@@ -692,6 +692,26 @@
       "flagged_date": "2026-12-18"
     },
     {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 850,
+      "expiry": "2026-12-21",
+      "volume": 12579,
+      "openInterest": 1149,
+      "vol_oi": 10.9,
+      "iv": 49.6,
+      "side_hint": "likely BUY",
+      "underlying": 802.95,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 81,
+        "confidence": 0.46,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-18"
+    },
+    {
       "ticker": "AMD",
       "type": "put",
       "strike": 490,
@@ -727,6 +747,26 @@
         "direction": "bullish",
         "conviction": 75,
         "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-18"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "put",
+      "strike": 133,
+      "expiry": "2026-12-21",
+      "volume": 10798,
+      "openInterest": 239,
+      "vol_oi": 45.2,
+      "iv": 38.3,
+      "side_hint": "likely BUY",
+      "underlying": 139.515,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 76,
+        "confidence": 0.41,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-18"
@@ -812,6 +852,26 @@
       "flagged_date": "2026-12-18"
     },
     {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 143,
+      "expiry": "2026-12-21",
+      "volume": 8263,
+      "openInterest": 334,
+      "vol_oi": 24.7,
+      "iv": 35.1,
+      "side_hint": "likely SELL",
+      "underlying": 139.515,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 55,
+        "confidence": 0.41,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-18"
+    },
+    {
       "ticker": "PLTR",
       "type": "call",
       "strike": 205,
@@ -827,6 +887,26 @@
         "direction": "bullish",
         "conviction": 79,
         "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-18"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 141,
+      "expiry": "2026-12-21",
+      "volume": 8223,
+      "openInterest": 632,
+      "vol_oi": 13,
+      "iv": 33.6,
+      "side_hint": "likely SELL",
+      "underlying": 139.515,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 55,
+        "confidence": 0.41,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-18"
@@ -892,6 +972,26 @@
       "flagged_date": "2026-12-18"
     },
     {
+      "ticker": "AVGO",
+      "type": "call",
+      "strike": 392.5,
+      "expiry": "2026-12-18",
+      "volume": 6936,
+      "openInterest": 390,
+      "vol_oi": 17.8,
+      "iv": 27,
+      "side_hint": "likely BUY",
+      "underlying": 390.34,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 80,
+        "confidence": 0.46,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-18"
+    },
+    {
       "ticker": "AMD",
       "type": "call",
       "strike": 507.5,
@@ -930,108 +1030,8 @@
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-18"
-    },
-    {
-      "ticker": "SMCI",
-      "type": "call",
-      "strike": 23.5,
-      "expiry": "2026-12-18",
-      "volume": 6446,
-      "openInterest": 510,
-      "vol_oi": 12.6,
-      "iv": 106.3,
-      "side_hint": "likely BUY",
-      "underlying": 25.835,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 74,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-18"
-    },
-    {
-      "ticker": "PLTR",
-      "type": "call",
-      "strike": 210,
-      "expiry": "2026-12-24",
-      "volume": 6222,
-      "openInterest": 928,
-      "vol_oi": 6.7,
-      "iv": 43.1,
-      "side_hint": "likely BUY",
-      "underlying": 203.32,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-18"
-    },
-    {
-      "ticker": "SMCI",
-      "type": "call",
-      "strike": 26.5,
-      "expiry": "2026-12-24",
-      "volume": 6213,
-      "openInterest": 156,
-      "vol_oi": 39.8,
-      "iv": 59.6,
-      "side_hint": "likely BUY",
-      "underlying": 25.29,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 84,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-18"
-    },
-    {
-      "ticker": "CRWD",
-      "type": "call",
-      "strike": 265,
-      "expiry": "2026-12-24",
-      "volume": 3524,
-      "openInterest": 664,
-      "vol_oi": 5.3,
-      "iv": 65.4,
-      "side_hint": "likely SELL",
-      "underlying": 252.295,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 50,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-18"
-    },
-    {
-      "ticker": "MU",
-      "type": "call",
-      "strike": 815,
-      "expiry": "2026-12-21",
-      "volume": 2431,
-      "openInterest": 133,
-      "vol_oi": 18.3,
-      "iv": 76.3,
-      "side_hint": "likely BUY",
-      "underlying": 777.78,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-18"
     }
   ],
-  "suppressedNoise": 50,
+  "suppressedNoise": 54,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
