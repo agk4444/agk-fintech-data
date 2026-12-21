@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T15:58:48Z",
-  "lastScanAt": "2026-12-21T10:58:45-05:00",
+  "generatedAt": "2026-12-21T16:28:37Z",
+  "lastScanAt": "2026-12-21T11:28:35-05:00",
   "scanDate": "2026-12-21",
   "tickers": [
     "NVDA",
@@ -45,6 +45,26 @@
         "action": "actionable",
         "direction": "bullish",
         "conviction": 70,
+        "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-21"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 148,
+      "expiry": "2026-12-21",
+      "volume": 19820,
+      "openInterest": 2273,
+      "vol_oi": 8.7,
+      "iv": 46.1,
+      "side_hint": "likely BUY",
+      "underlying": 141.4,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 71,
         "confidence": 0.43,
         "model": "jev-1.14.0"
       },
@@ -111,6 +131,26 @@
       "flagged_date": "2026-12-21"
     },
     {
+      "ticker": "PLTR",
+      "type": "call",
+      "strike": 220,
+      "expiry": "2026-12-24",
+      "volume": 11875,
+      "openInterest": 419,
+      "vol_oi": 28.3,
+      "iv": 42.5,
+      "side_hint": "likely BUY",
+      "underlying": 205.2126,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 82,
+        "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-21"
+    },
+    {
       "ticker": "AMZN",
       "type": "call",
       "strike": 272.5,
@@ -126,6 +166,26 @@
         "direction": "bullish",
         "conviction": 69,
         "confidence": 0.37,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-21"
+    },
+    {
+      "ticker": "MSFT",
+      "type": "call",
+      "strike": 467.5,
+      "expiry": "2026-12-21",
+      "volume": 10824,
+      "openInterest": 26,
+      "vol_oi": 416.3,
+      "iv": 15.6,
+      "side_hint": "likely BUY",
+      "underlying": 464.6,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 72,
+        "confidence": 0.42,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-21"
@@ -251,6 +311,6 @@
       "flagged_date": "2026-12-21"
     }
   ],
-  "suppressedNoise": 19,
+  "suppressedNoise": 26,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
