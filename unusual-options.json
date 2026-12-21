@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T18:28:41Z",
-  "lastScanAt": "2026-12-21T13:28:40-05:00",
+  "generatedAt": "2026-12-21T18:58:46Z",
+  "lastScanAt": "2026-12-21T13:58:42-05:00",
   "scanDate": "2026-12-21",
   "tickers": [
     "NVDA",
@@ -573,6 +573,26 @@
       "flagged_date": "2026-12-21"
     },
     {
+      "ticker": "AVGO",
+      "type": "call",
+      "strike": 397.5,
+      "expiry": "2026-12-21",
+      "volume": 10256,
+      "openInterest": 206,
+      "vol_oi": 49.8,
+      "iv": 10.9,
+      "side_hint": "likely BUY",
+      "underlying": 395.63,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 77,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-21"
+    },
+    {
       "ticker": "PLTR",
       "type": "call",
       "strike": 212.5,
@@ -588,6 +608,26 @@
         "direction": "bullish",
         "conviction": 82,
         "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-21"
+    },
+    {
+      "ticker": "META",
+      "type": "call",
+      "strike": 737.5,
+      "expiry": "2026-12-21",
+      "volume": 9192,
+      "openInterest": 104,
+      "vol_oi": 88.4,
+      "iv": 15.8,
+      "side_hint": "?",
+      "underlying": 723.45,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.29,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-21"
@@ -693,6 +733,6 @@
       "flagged_date": "2026-12-21"
     }
   ],
-  "suppressedNoise": 47,
+  "suppressedNoise": 55,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
