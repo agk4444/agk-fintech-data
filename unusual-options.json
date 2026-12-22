@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T20:28:44Z",
-  "lastScanAt": "2026-12-21T15:28:41-05:00",
-  "scanDate": "2026-12-21",
+  "generatedAt": "2026-12-22T14:58:36Z",
+  "lastScanAt": "2026-12-22T09:58:33-05:00",
+  "scanDate": "2026-12-22",
   "tickers": [
     "NVDA",
     "MSFT",
@@ -33,636 +33,34 @@
     {
       "ticker": "NVDA",
       "type": "call",
-      "strike": 142,
-      "expiry": "2026-12-21",
-      "volume": 74371,
-      "openInterest": 5860,
-      "vol_oi": 12.7,
-      "iv": 27.4,
-      "side_hint": "likely BUY",
-      "underlying": 142.8199,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 70,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "call",
-      "strike": 141,
-      "expiry": "2026-12-21",
-      "volume": 34436,
-      "openInterest": 5402,
-      "vol_oi": 6.4,
-      "iv": 27.3,
-      "side_hint": "likely BUY",
-      "underlying": 141.365,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 68,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "call",
-      "strike": 148,
-      "expiry": "2026-12-21",
-      "volume": 19820,
-      "openInterest": 2273,
-      "vol_oi": 8.7,
-      "iv": 46.1,
-      "side_hint": "likely BUY",
-      "underlying": 141.4,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 71,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 138,
-      "expiry": "2026-12-21",
-      "volume": 18580,
-      "openInterest": 2656,
-      "vol_oi": 7,
-      "iv": 27.7,
-      "side_hint": "likely BUY",
-      "underlying": 141.365,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 60,
-        "confidence": 0.38,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "call",
-      "strike": 145,
-      "expiry": "2026-12-23",
-      "volume": 16978,
-      "openInterest": 2500,
-      "vol_oi": 6.8,
-      "iv": 46,
-      "side_hint": "likely BUY",
-      "underlying": 141.41,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 82,
-        "confidence": 0.47,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "call",
-      "strike": 820,
-      "expiry": "2026-12-21",
-      "volume": 15508,
-      "openInterest": 177,
-      "vol_oi": 87.6,
-      "iv": 54.8,
-      "side_hint": "likely BUY",
-      "underlying": 787.149,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.39,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "call",
-      "strike": 292.5,
-      "expiry": "2026-12-21",
-      "volume": 15482,
-      "openInterest": 168,
-      "vol_oi": 92.2,
-      "iv": 19.8,
-      "side_hint": "likely BUY",
-      "underlying": 289.285,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 73,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "put",
-      "strike": 785,
-      "expiry": "2026-12-21",
-      "volume": 14790,
-      "openInterest": 574,
-      "vol_oi": 25.8,
-      "iv": 27,
-      "side_hint": "likely BUY",
-      "underlying": 795.6,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 72,
-        "confidence": 0.4,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "put",
-      "strike": 780,
-      "expiry": "2026-12-21",
-      "volume": 13908,
-      "openInterest": 933,
-      "vol_oi": 14.9,
-      "iv": 34.2,
-      "side_hint": "likely BUY",
-      "underlying": 787.149,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 70,
-        "confidence": 0.4,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AMD",
-      "type": "call",
-      "strike": 500,
-      "expiry": "2026-12-21",
-      "volume": 13535,
-      "openInterest": 892,
-      "vol_oi": 15.2,
-      "iv": 20.9,
-      "side_hint": "likely BUY",
-      "underlying": 496.49,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 74,
-        "confidence": 0.45,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "META",
-      "type": "call",
-      "strike": 740,
-      "expiry": "2026-12-21",
-      "volume": 13122,
-      "openInterest": 458,
-      "vol_oi": 28.7,
-      "iv": 25.9,
-      "side_hint": "likely BUY",
-      "underlying": 728.3,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 72,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MSFT",
-      "type": "call",
-      "strike": 462.5,
-      "expiry": "2026-12-21",
-      "volume": 13040,
-      "openInterest": 1095,
-      "vol_oi": 11.9,
-      "iv": 10,
-      "side_hint": "likely BUY",
-      "underlying": 462.17,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 75,
-        "confidence": 0.41,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "call",
-      "strike": 290,
-      "expiry": "2026-12-21",
-      "volume": 12198,
-      "openInterest": 2412,
-      "vol_oi": 5.1,
-      "iv": 15,
-      "side_hint": "likely BUY",
-      "underlying": 290.08,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 66,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "PLTR",
-      "type": "call",
-      "strike": 220,
+      "strike": 240,
       "expiry": "2026-12-24",
-      "volume": 11875,
-      "openInterest": 419,
-      "vol_oi": 28.3,
-      "iv": 42.5,
-      "side_hint": "likely BUY",
-      "underlying": 205.2126,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 82,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "put",
-      "strike": 775,
-      "expiry": "2026-12-21",
-      "volume": 11705,
-      "openInterest": 1682,
-      "vol_oi": 7,
-      "iv": 30.5,
-      "side_hint": "likely BUY",
-      "underlying": 795.6,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 68,
-        "confidence": 0.41,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 135,
-      "expiry": "2026-12-23",
-      "volume": 11635,
-      "openInterest": 1638,
-      "vol_oi": 7.1,
-      "iv": 46.7,
-      "side_hint": "likely BUY",
-      "underlying": 140.82,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 76,
-        "confidence": 0.39,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AMZN",
-      "type": "call",
-      "strike": 272.5,
-      "expiry": "2026-12-21",
-      "volume": 11580,
-      "openInterest": 143,
-      "vol_oi": 81,
-      "iv": 18.8,
-      "side_hint": "likely BUY",
-      "underlying": 268.395,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 69,
-        "confidence": 0.37,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AMD",
-      "type": "call",
-      "strike": 510,
-      "expiry": "2026-12-21",
-      "volume": 11497,
-      "openInterest": 684,
-      "vol_oi": 16.8,
-      "iv": 28.1,
-      "side_hint": "likely BUY",
-      "underlying": 498.58,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 74,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "call",
-      "strike": 143,
-      "expiry": "2026-12-23",
-      "volume": 11462,
-      "openInterest": 984,
-      "vol_oi": 11.6,
-      "iv": 45.6,
-      "side_hint": "likely BUY",
-      "underlying": 141.41,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.45,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "call",
-      "strike": 825,
-      "expiry": "2026-12-21",
-      "volume": 11393,
-      "openInterest": 1158,
-      "vol_oi": 9.8,
-      "iv": 37,
-      "side_hint": "likely BUY",
-      "underlying": 796.6,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 77,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AMD",
-      "type": "put",
-      "strike": 490,
-      "expiry": "2026-12-21",
-      "volume": 11385,
-      "openInterest": 525,
-      "vol_oi": 21.7,
-      "iv": 23,
-      "side_hint": "likely BUY",
-      "underlying": 498.58,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 66,
-        "confidence": 0.39,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "call",
-      "strike": 141,
-      "expiry": "2026-12-23",
-      "volume": 11242,
-      "openInterest": 1795,
-      "vol_oi": 6.3,
-      "iv": 39.3,
-      "side_hint": "likely BUY",
-      "underlying": 140.82,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 77,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AVGO",
-      "type": "call",
-      "strike": 400,
-      "expiry": "2026-12-21",
-      "volume": 11089,
-      "openInterest": 1340,
-      "vol_oi": 8.3,
-      "iv": 21.7,
-      "side_hint": "likely BUY",
-      "underlying": 390.66,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 72,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "call",
-      "strike": 830,
-      "expiry": "2026-12-21",
-      "volume": 10997,
-      "openInterest": 522,
-      "vol_oi": 21.1,
-      "iv": 40.2,
-      "side_hint": "likely BUY",
-      "underlying": 796.75,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 140,
-      "expiry": "2026-12-23",
-      "volume": 10972,
-      "openInterest": 842,
-      "vol_oi": 13,
-      "iv": 43.3,
-      "side_hint": "likely SELL",
-      "underlying": 142.145,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 54,
-        "confidence": 0.41,
-        "model": "jev-1.14.0",
-        "jev_direction": "bearish"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MSFT",
-      "type": "call",
-      "strike": 467.5,
-      "expiry": "2026-12-21",
-      "volume": 10824,
-      "openInterest": 26,
-      "vol_oi": 416.3,
-      "iv": 15.6,
-      "side_hint": "likely BUY",
-      "underlying": 464.6,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 72,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "put",
-      "strike": 290,
-      "expiry": "2026-12-21",
-      "volume": 10719,
-      "openInterest": 58,
-      "vol_oi": 184.8,
-      "iv": 23.8,
-      "side_hint": "likely BUY",
-      "underlying": 296.14,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 63,
-        "confidence": 0.37,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "PLTR",
-      "type": "call",
-      "strike": 215,
-      "expiry": "2026-12-24",
-      "volume": 10519,
-      "openInterest": 638,
-      "vol_oi": 16.5,
-      "iv": 38.1,
-      "side_hint": "likely BUY",
-      "underlying": 205.35,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 84,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 124,
-      "expiry": "2026-12-23",
-      "volume": 10519,
-      "openInterest": 514,
-      "vol_oi": 20.5,
-      "iv": 56.3,
-      "side_hint": "likely BUY",
-      "underlying": 140.605,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 70,
-        "confidence": 0.35,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 141,
-      "expiry": "2026-12-23",
-      "volume": 10512,
-      "openInterest": 104,
-      "vol_oi": 101.1,
-      "iv": 42.9,
-      "side_hint": "likely SELL",
-      "underlying": 142.145,
+      "volume": 24556,
+      "openInterest": 4058,
+      "vol_oi": 6.1,
+      "iv": 193.8,
+      "side_hint": "?",
+      "underlying": 135.66,
       "jev": {
         "action": "actionable",
         "direction": "bullish",
         "conviction": 60,
-        "confidence": 0.44,
-        "model": "jev-1.14.0",
-        "jev_direction": "bearish"
+        "confidence": 0.3,
+        "model": "jev-1.14.0"
       },
-      "flagged_date": "2026-12-21"
+      "flagged_date": "2026-12-22"
     },
     {
       "ticker": "NVDA",
       "type": "call",
-      "strike": 146,
+      "strike": 136,
       "expiry": "2026-12-23",
-      "volume": 10388,
-      "openInterest": 670,
-      "vol_oi": 15.5,
-      "iv": 46.4,
+      "volume": 9818,
+      "openInterest": 1577,
+      "vol_oi": 6.2,
+      "iv": 42.7,
       "side_hint": "likely BUY",
-      "underlying": 140.605,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.41,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MSFT",
-      "type": "call",
-      "strike": 460,
-      "expiry": "2026-12-21",
-      "volume": 10383,
-      "openInterest": 1822,
-      "vol_oi": 5.7,
-      "iv": 8.4,
-      "side_hint": "likely BUY",
-      "underlying": 458.7,
+      "underlying": 135.66,
       "jev": {
         "action": "actionable",
         "direction": "bullish",
@@ -670,370 +68,89 @@
         "confidence": 0.48,
         "model": "jev-1.14.0"
       },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AVGO",
-      "type": "call",
-      "strike": 397.5,
-      "expiry": "2026-12-21",
-      "volume": 10256,
-      "openInterest": 206,
-      "vol_oi": 49.8,
-      "iv": 10.9,
-      "side_hint": "likely BUY",
-      "underlying": 395.63,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 77,
-        "confidence": 0.45,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "PLTR",
-      "type": "call",
-      "strike": 212.5,
-      "expiry": "2026-12-24",
-      "volume": 10243,
-      "openInterest": 165,
-      "vol_oi": 62.1,
-      "iv": 37.7,
-      "side_hint": "likely BUY",
-      "underlying": 208.6242,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 82,
-        "confidence": 0.45,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 142,
-      "expiry": "2026-12-23",
-      "volume": 10149,
-      "openInterest": 175,
-      "vol_oi": 58,
-      "iv": 48.1,
-      "side_hint": "likely BUY",
-      "underlying": 140.82,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 82,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "META",
-      "type": "call",
-      "strike": 725,
-      "expiry": "2026-12-21",
-      "volume": 9948,
-      "openInterest": 356,
-      "vol_oi": 27.9,
-      "iv": 10.2,
-      "side_hint": "likely BUY",
-      "underlying": 721.975,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 75,
-        "confidence": 0.44,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "META",
-      "type": "call",
-      "strike": 727.5,
-      "expiry": "2026-12-21",
-      "volume": 9483,
-      "openInterest": 160,
-      "vol_oi": 59.3,
-      "iv": 10.8,
-      "side_hint": "likely BUY",
-      "underlying": 723.43,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "META",
-      "type": "call",
-      "strike": 737.5,
-      "expiry": "2026-12-21",
-      "volume": 9192,
-      "openInterest": 104,
-      "vol_oi": 88.4,
-      "iv": 15.8,
-      "side_hint": "?",
-      "underlying": 723.45,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 74,
-        "confidence": 0.29,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AVGO",
-      "type": "call",
-      "strike": 405,
-      "expiry": "2026-12-21",
-      "volume": 9180,
-      "openInterest": 96,
-      "vol_oi": 95.6,
-      "iv": 28.9,
-      "side_hint": "likely BUY",
-      "underlying": 392.86,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 74,
-        "confidence": 0.41,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "MU",
-      "type": "call",
-      "strike": 800,
-      "expiry": "2026-12-23",
-      "volume": 8690,
-      "openInterest": 555,
-      "vol_oi": 15.7,
-      "iv": 49.6,
-      "side_hint": "likely BUY",
-      "underlying": 794.34,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 82,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "call",
-      "strike": 300,
-      "expiry": "2026-12-23",
-      "volume": 8316,
-      "openInterest": 250,
-      "vol_oi": 33.3,
-      "iv": 30.4,
-      "side_hint": "likely SELL",
-      "underlying": 289.335,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 52,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AMD",
-      "type": "put",
-      "strike": 492.5,
-      "expiry": "2026-12-21",
-      "volume": 8279,
-      "openInterest": 387,
-      "vol_oi": 21.4,
-      "iv": 19.9,
-      "side_hint": "likely BUY",
-      "underlying": 499.71,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 66,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "put",
-      "strike": 138,
-      "expiry": "2026-12-23",
-      "volume": 8250,
-      "openInterest": 645,
-      "vol_oi": 12.8,
-      "iv": 43.4,
-      "side_hint": "likely BUY",
-      "underlying": 141.27,
-      "jev": {
-        "action": "actionable",
-        "direction": "bearish",
-        "conviction": 72,
-        "confidence": 0.42,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "AMZN",
-      "type": "call",
-      "strike": 270,
-      "expiry": "2026-12-23",
-      "volume": 7766,
-      "openInterest": 1532,
-      "vol_oi": 5.1,
-      "iv": 25.4,
-      "side_hint": "likely BUY",
-      "underlying": 269.32,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.46,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "PLTR",
-      "type": "call",
-      "strike": 210,
-      "expiry": "2026-12-24",
-      "volume": 7727,
-      "openInterest": 1387,
-      "vol_oi": 5.6,
-      "iv": 61.4,
-      "side_hint": "likely BUY",
-      "underlying": 207.54,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 77,
-        "confidence": 0.43,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
+      "flagged_date": "2026-12-22"
     },
     {
       "ticker": "AMZN",
       "type": "call",
       "strike": 272.5,
       "expiry": "2026-12-23",
-      "volume": 7663,
+      "volume": 4619,
       "openInterest": 625,
-      "vol_oi": 12.3,
-      "iv": 24.6,
+      "vol_oi": 7.4,
+      "iv": 23.2,
       "side_hint": "likely BUY",
-      "underlying": 269.32,
+      "underlying": 270.75,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.48,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-22"
+    },
+    {
+      "ticker": "AMZN",
+      "type": "call",
+      "strike": 275,
+      "expiry": "2026-12-23",
+      "volume": 4362,
+      "openInterest": 181,
+      "vol_oi": 24.1,
+      "iv": 23.9,
+      "side_hint": "likely BUY",
+      "underlying": 270.75,
       "jev": {
         "action": "actionable",
         "direction": "bullish",
         "conviction": 78,
-        "confidence": 0.47,
+        "confidence": 0.45,
         "model": "jev-1.14.0"
       },
-      "flagged_date": "2026-12-21"
+      "flagged_date": "2026-12-22"
     },
     {
-      "ticker": "PLTR",
+      "ticker": "MU",
       "type": "put",
-      "strike": 200,
-      "expiry": "2026-12-24",
-      "volume": 7338,
-      "openInterest": 69,
-      "vol_oi": 106.3,
-      "iv": 39.7,
-      "side_hint": "likely SELL",
-      "underlying": 207.645,
+      "strike": 750,
+      "expiry": "2026-12-23",
+      "volume": 3588,
+      "openInterest": 335,
+      "vol_oi": 10.7,
+      "iv": 62.3,
+      "side_hint": "likely BUY",
+      "underlying": 765.25,
       "jev": {
         "action": "actionable",
-        "direction": "bullish",
-        "conviction": 60,
-        "confidence": 0.42,
-        "model": "jev-1.14.0",
-        "jev_direction": "bearish"
+        "direction": "bearish",
+        "conviction": 76,
+        "confidence": 0.39,
+        "model": "jev-1.14.0"
       },
-      "flagged_date": "2026-12-21"
+      "flagged_date": "2026-12-22"
     },
     {
       "ticker": "MU",
       "type": "call",
-      "strike": 850,
-      "expiry": "2026-12-24",
-      "volume": 7248,
-      "openInterest": 1298,
-      "vol_oi": 5.6,
-      "iv": 55.9,
-      "side_hint": "likely BUY",
-      "underlying": 792.18,
+      "strike": 800,
+      "expiry": "2026-12-28",
+      "volume": 3166,
+      "openInterest": 413,
+      "vol_oi": 7.7,
+      "iv": 46.9,
+      "side_hint": "likely SELL",
+      "underlying": 765.25,
       "jev": {
         "action": "actionable",
-        "direction": "bullish",
-        "conviction": 77,
-        "confidence": 0.44,
+        "direction": "bearish",
+        "conviction": 54,
+        "confidence": 0.41,
         "model": "jev-1.14.0"
       },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "META",
-      "type": "call",
-      "strike": 742.5,
-      "expiry": "2026-12-21",
-      "volume": 7026,
-      "openInterest": 159,
-      "vol_oi": 44.2,
-      "iv": 19.9,
-      "side_hint": "?",
-      "underlying": 722.53,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 72,
-        "confidence": 0.28,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "call",
-      "strike": 295,
-      "expiry": "2026-12-21",
-      "volume": 6453,
-      "openInterest": 706,
-      "vol_oi": 9.1,
-      "iv": 33,
-      "side_hint": "likely BUY",
-      "underlying": 293.1593,
-      "jev": {
-        "action": "actionable",
-        "direction": "bullish",
-        "conviction": 78,
-        "confidence": 0.47,
-        "model": "jev-1.14.0"
-      },
-      "flagged_date": "2026-12-21"
+      "flagged_date": "2026-12-22"
     }
   ],
-  "suppressedNoise": 68,
+  "suppressedNoise": 4,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
