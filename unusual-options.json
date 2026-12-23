@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:58:40Z",
-  "lastScanAt": "2026-12-23T12:58:37-05:00",
+  "generatedAt": "2026-12-23T18:29:39Z",
+  "lastScanAt": "2026-12-23T13:29:36-05:00",
   "scanDate": "2026-12-23",
   "tickers": [
     "NVDA",
@@ -86,6 +86,26 @@
         "direction": "bullish",
         "conviction": 81,
         "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 138,
+      "expiry": "2026-12-31",
+      "volume": 19589,
+      "openInterest": 3689,
+      "vol_oi": 5.3,
+      "iv": 47.1,
+      "side_hint": "likely SELL",
+      "underlying": 138.415,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 57,
+        "confidence": 0.41,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-23"
@@ -472,6 +492,26 @@
       "flagged_date": "2026-12-23"
     },
     {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 765,
+      "expiry": "2026-12-24",
+      "volume": 6941,
+      "openInterest": 656,
+      "vol_oi": 10.6,
+      "iv": 41,
+      "side_hint": "likely BUY",
+      "underlying": 766.9401,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 82,
+        "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
       "ticker": "AMD",
       "type": "put",
       "strike": 470,
@@ -492,6 +532,26 @@
       "flagged_date": "2026-12-23"
     },
     {
+      "ticker": "META",
+      "type": "call",
+      "strike": 737.5,
+      "expiry": "2026-12-23",
+      "volume": 6731,
+      "openInterest": 590,
+      "vol_oi": 11.4,
+      "iv": 13.6,
+      "side_hint": "likely BUY",
+      "underlying": 729.79,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 79,
+        "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
       "ticker": "MU",
       "type": "call",
       "strike": 810,
@@ -507,6 +567,26 @@
         "direction": "bullish",
         "conviction": 80,
         "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "MSFT",
+      "type": "put",
+      "strike": 452.5,
+      "expiry": "2026-12-23",
+      "volume": 6638,
+      "openInterest": 336,
+      "vol_oi": 19.8,
+      "iv": 10.9,
+      "side_hint": "?",
+      "underlying": 458.42,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 68,
+        "confidence": 0.31,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-23"
@@ -572,6 +652,6 @@
       "flagged_date": "2026-12-23"
     }
   ],
-  "suppressedNoise": 43,
+  "suppressedNoise": 49,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
