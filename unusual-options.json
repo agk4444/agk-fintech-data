@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T14:58:39Z",
-  "lastScanAt": "2026-12-23T09:58:36-05:00",
+  "generatedAt": "2026-12-23T15:28:47Z",
+  "lastScanAt": "2026-12-23T10:28:45-05:00",
   "scanDate": "2026-12-23",
   "tickers": [
     "NVDA",
@@ -30,6 +30,106 @@
   ],
   "status": "ALERT",
   "alerts": [
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 137,
+      "expiry": "2026-12-23",
+      "volume": 42316,
+      "openInterest": 7227,
+      "vol_oi": 5.9,
+      "iv": 36.3,
+      "side_hint": "likely BUY",
+      "underlying": 135.545,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 76,
+        "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 800,
+      "expiry": "2026-12-23",
+      "volume": 17550,
+      "openInterest": 2592,
+      "vol_oi": 6.8,
+      "iv": 51,
+      "side_hint": "likely BUY",
+      "underlying": 766.8,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 78,
+        "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 144,
+      "expiry": "2026-12-31",
+      "volume": 15596,
+      "openInterest": 1936,
+      "vol_oi": 8.1,
+      "iv": 45.5,
+      "side_hint": "likely SELL",
+      "underlying": 135.545,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 52,
+        "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "AVGO",
+      "type": "call",
+      "strike": 400,
+      "expiry": "2026-12-23",
+      "volume": 8549,
+      "openInterest": 604,
+      "vol_oi": 14.2,
+      "iv": 26.6,
+      "side_hint": "likely BUY",
+      "underlying": 396.335,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 79,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "PLTR",
+      "type": "call",
+      "strike": 207.5,
+      "expiry": "2026-12-24",
+      "volume": 5310,
+      "openInterest": 384,
+      "vol_oi": 13.8,
+      "iv": 43.2,
+      "side_hint": "likely SELL",
+      "underlying": 205.815,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 56,
+        "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
     {
       "ticker": "MRVL",
       "type": "call",
@@ -71,6 +171,6 @@
       "flagged_date": "2026-12-23"
     }
   ],
-  "suppressedNoise": 8,
+  "suppressedNoise": 13,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
