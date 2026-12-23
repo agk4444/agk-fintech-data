@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:29:39Z",
-  "lastScanAt": "2026-12-23T13:29:36-05:00",
+  "generatedAt": "2026-12-23T18:58:46Z",
+  "lastScanAt": "2026-12-23T13:58:43-05:00",
   "scanDate": "2026-12-23",
   "tickers": [
     "NVDA",
@@ -226,6 +226,26 @@
         "direction": "bearish",
         "conviction": 54,
         "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "call",
+      "strike": 292.5,
+      "expiry": "2026-12-23",
+      "volume": 10422,
+      "openInterest": 2076,
+      "vol_oi": 5,
+      "iv": 12.5,
+      "side_hint": "likely BUY",
+      "underlying": 288.835,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 73,
+        "confidence": 0.44,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-23"
@@ -593,6 +613,46 @@
     },
     {
       "ticker": "PLTR",
+      "type": "put",
+      "strike": 200,
+      "expiry": "2026-12-24",
+      "volume": 6636,
+      "openInterest": 69,
+      "vol_oi": 96.2,
+      "iv": 30.9,
+      "side_hint": "likely BUY",
+      "underlying": 207.4055,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 70,
+        "confidence": 0.34,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "AMD",
+      "type": "call",
+      "strike": 490,
+      "expiry": "2026-12-23",
+      "volume": 6294,
+      "openInterest": 182,
+      "vol_oi": 34.6,
+      "iv": 22.5,
+      "side_hint": "likely BUY",
+      "underlying": 477.67,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 75,
+        "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "PLTR",
       "type": "call",
       "strike": 207.5,
       "expiry": "2026-12-24",
@@ -652,6 +712,6 @@
       "flagged_date": "2026-12-23"
     }
   ],
-  "suppressedNoise": 49,
+  "suppressedNoise": 56,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
