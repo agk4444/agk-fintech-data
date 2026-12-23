@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:58:46Z",
-  "lastScanAt": "2026-12-23T13:58:43-05:00",
+  "generatedAt": "2026-12-23T19:28:46Z",
+  "lastScanAt": "2026-12-23T14:28:43-05:00",
   "scanDate": "2026-12-23",
   "tickers": [
     "NVDA",
@@ -86,6 +86,26 @@
         "direction": "bullish",
         "conviction": 81,
         "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "put",
+      "strike": 134,
+      "expiry": "2026-12-24",
+      "volume": 23775,
+      "openInterest": 4758,
+      "vol_oi": 5,
+      "iv": 31.9,
+      "side_hint": "likely BUY",
+      "underlying": 138.615,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 64,
+        "confidence": 0.37,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-23"
@@ -327,6 +347,26 @@
         "direction": "bullish",
         "conviction": 78,
         "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "NVDA",
+      "type": "put",
+      "strike": 123,
+      "expiry": "2026-12-24",
+      "volume": 8299,
+      "openInterest": 1599,
+      "vol_oi": 5.2,
+      "iv": 59.4,
+      "side_hint": "?",
+      "underlying": 138.615,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 57,
+        "confidence": 0.29,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-23"
@@ -632,6 +672,27 @@
       "flagged_date": "2026-12-23"
     },
     {
+      "ticker": "NVDA",
+      "type": "put",
+      "strike": 134,
+      "expiry": "2026-12-28",
+      "volume": 6330,
+      "openInterest": 803,
+      "vol_oi": 7.9,
+      "iv": 29.4,
+      "side_hint": "likely SELL",
+      "underlying": 138.615,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 65,
+        "confidence": 0.43,
+        "model": "jev-1.14.0",
+        "jev_direction": "bearish"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
       "ticker": "AMD",
       "type": "call",
       "strike": 490,
@@ -647,6 +708,66 @@
         "direction": "bullish",
         "conviction": 75,
         "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "MU",
+      "type": "put",
+      "strike": 747.5,
+      "expiry": "2026-12-23",
+      "volume": 5746,
+      "openInterest": 518,
+      "vol_oi": 11.1,
+      "iv": 26.3,
+      "side_hint": "likely BUY",
+      "underlying": 768.7598,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 72,
+        "confidence": 0.39,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "AMD",
+      "type": "call",
+      "strike": 477.5,
+      "expiry": "2026-12-24",
+      "volume": 5681,
+      "openInterest": 36,
+      "vol_oi": 157.8,
+      "iv": 42.9,
+      "side_hint": "likely BUY",
+      "underlying": 477.8016,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 78,
+        "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-23"
+    },
+    {
+      "ticker": "AMD",
+      "type": "put",
+      "strike": 270,
+      "expiry": "2027-01-08",
+      "volume": 5503,
+      "openInterest": 126,
+      "vol_oi": 43.7,
+      "iv": 91.4,
+      "side_hint": "likely BUY",
+      "underlying": 477.8016,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 62,
+        "confidence": 0.37,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-23"
@@ -712,6 +833,6 @@
       "flagged_date": "2026-12-23"
     }
   ],
-  "suppressedNoise": 56,
+  "suppressedNoise": 60,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
