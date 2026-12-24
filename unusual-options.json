@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T15:58:52Z",
-  "lastScanAt": "2026-12-24T10:58:51-05:00",
+  "generatedAt": "2026-12-24T16:28:45Z",
+  "lastScanAt": "2026-12-24T11:28:43-05:00",
   "scanDate": "2026-12-24",
   "tickers": [
     "NVDA",
@@ -271,6 +271,26 @@
       "flagged_date": "2026-12-24"
     },
     {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 795,
+      "expiry": "2026-12-24",
+      "volume": 12801,
+      "openInterest": 674,
+      "vol_oi": 19,
+      "iv": 27.1,
+      "side_hint": "likely BUY",
+      "underlying": 770.88,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-24"
+    },
+    {
       "ticker": "AMD",
       "type": "call",
       "strike": 490,
@@ -371,6 +391,46 @@
       "flagged_date": "2026-12-24"
     },
     {
+      "ticker": "PLTR",
+      "type": "call",
+      "strike": 210,
+      "expiry": "2026-12-31",
+      "volume": 11246,
+      "openInterest": 2183,
+      "vol_oi": 5.2,
+      "iv": 29.4,
+      "side_hint": "likely BUY",
+      "underlying": 207.95,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 77,
+        "confidence": 0.46,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-24"
+    },
+    {
+      "ticker": "META",
+      "type": "call",
+      "strike": 750,
+      "expiry": "2026-12-24",
+      "volume": 11190,
+      "openInterest": 2079,
+      "vol_oi": 5.4,
+      "iv": 14.6,
+      "side_hint": "likely BUY",
+      "underlying": 738.25,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-24"
+    },
+    {
       "ticker": "META",
       "type": "call",
       "strike": 745,
@@ -411,6 +471,6 @@
       "flagged_date": "2026-12-24"
     }
   ],
-  "suppressedNoise": 11,
+  "suppressedNoise": 18,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
