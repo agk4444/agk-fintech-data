@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T16:58:44Z",
-  "lastScanAt": "2026-12-24T11:58:43-05:00",
+  "generatedAt": "2026-12-24T17:28:54Z",
+  "lastScanAt": "2026-12-24T12:28:51-05:00",
   "scanDate": "2026-12-24",
   "tickers": [
     "NVDA",
@@ -371,6 +371,26 @@
       "flagged_date": "2026-12-24"
     },
     {
+      "ticker": "SMCI",
+      "type": "call",
+      "strike": 32,
+      "expiry": "2026-12-31",
+      "volume": 14633,
+      "openInterest": 1558,
+      "vol_oi": 9.4,
+      "iv": 55.5,
+      "side_hint": "likely BUY",
+      "underlying": 27.85,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 72,
+        "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-24"
+    },
+    {
       "ticker": "GOOGL",
       "type": "put",
       "strike": 350,
@@ -591,6 +611,26 @@
       "flagged_date": "2026-12-24"
     },
     {
+      "ticker": "PLTR",
+      "type": "call",
+      "strike": 215,
+      "expiry": "2026-12-31",
+      "volume": 10972,
+      "openInterest": 1380,
+      "vol_oi": 8,
+      "iv": 30.7,
+      "side_hint": "likely BUY",
+      "underlying": 207.96,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 78,
+        "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-24"
+    },
+    {
       "ticker": "META",
       "type": "call",
       "strike": 745,
@@ -631,6 +671,6 @@
       "flagged_date": "2026-12-24"
     }
   ],
-  "suppressedNoise": 20,
+  "suppressedNoise": 28,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
