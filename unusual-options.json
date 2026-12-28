@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T19:58:40Z",
-  "lastScanAt": "2026-12-28T14:58:38-05:00",
+  "generatedAt": "2026-12-28T20:29:04Z",
+  "lastScanAt": "2026-12-28T15:29:01-05:00",
   "scanDate": "2026-12-28",
   "tickers": [
     "NVDA",
@@ -956,6 +956,66 @@
       "flagged_date": "2026-12-28"
     },
     {
+      "ticker": "NVDA",
+      "type": "call",
+      "strike": 152.5,
+      "expiry": "2026-12-30",
+      "volume": 3721,
+      "openInterest": 707,
+      "vol_oi": 5.3,
+      "iv": 43.7,
+      "side_hint": "likely BUY",
+      "underlying": 142.2,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 72,
+        "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-28"
+    },
+    {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 750,
+      "expiry": "2026-12-30",
+      "volume": 3700,
+      "openInterest": 105,
+      "vol_oi": 35.2,
+      "iv": 45.5,
+      "side_hint": "likely BUY",
+      "underlying": 743.585,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 84,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-28"
+    },
+    {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 745,
+      "expiry": "2026-12-30",
+      "volume": 3664,
+      "openInterest": 12,
+      "vol_oi": 305.3,
+      "iv": 45.7,
+      "side_hint": "likely BUY",
+      "underlying": 743.585,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 80,
+        "confidence": 0.45,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-28"
+    },
+    {
       "ticker": "ANET",
       "type": "put",
       "strike": 230,
@@ -977,6 +1037,6 @@
       "flagged_date": "2026-12-28"
     }
   ],
-  "suppressedNoise": 63,
+  "suppressedNoise": 70,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
