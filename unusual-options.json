@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T17:28:43Z",
-  "lastScanAt": "2026-12-30T12:28:40-05:00",
+  "generatedAt": "2026-12-30T17:58:41Z",
+  "lastScanAt": "2026-12-30T12:58:38-05:00",
   "scanDate": "2026-12-30",
   "tickers": [
     "NVDA",
@@ -105,6 +105,26 @@
         "action": "actionable",
         "direction": "bearish",
         "conviction": 70,
+        "confidence": 0.41,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
+      "ticker": "PLTR",
+      "type": "call",
+      "strike": 212.5,
+      "expiry": "2026-12-31",
+      "volume": 17919,
+      "openInterest": 3475,
+      "vol_oi": 5.2,
+      "iv": 41,
+      "side_hint": "likely BUY",
+      "underlying": 211.04,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 78,
         "confidence": 0.41,
         "model": "jev-1.14.0"
       },
@@ -291,6 +311,26 @@
       "flagged_date": "2026-12-30"
     },
     {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 720,
+      "expiry": "2026-12-31",
+      "volume": 8805,
+      "openInterest": 1296,
+      "vol_oi": 6.8,
+      "iv": 45.7,
+      "side_hint": "likely SELL",
+      "underlying": 698.52,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 52,
+        "confidence": 0.41,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
       "ticker": "AMD",
       "type": "call",
       "strike": 487.5,
@@ -451,6 +491,26 @@
       "flagged_date": "2026-12-30"
     },
     {
+      "ticker": "PLTR",
+      "type": "put",
+      "strike": 207.5,
+      "expiry": "2026-12-31",
+      "volume": 6534,
+      "openInterest": 463,
+      "vol_oi": 14.1,
+      "iv": 28.5,
+      "side_hint": "likely SELL",
+      "underlying": 211.04,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 52,
+        "confidence": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
       "ticker": "MSFT",
       "type": "put",
       "strike": 457.5,
@@ -511,6 +571,6 @@
       "flagged_date": "2026-12-30"
     }
   ],
-  "suppressedNoise": 36,
+  "suppressedNoise": 43,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
