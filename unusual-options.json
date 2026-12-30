@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T14:58:41Z",
-  "lastScanAt": "2026-12-30T09:58:38-05:00",
+  "generatedAt": "2026-12-30T15:28:45Z",
+  "lastScanAt": "2026-12-30T10:28:42-05:00",
   "scanDate": "2026-12-30",
   "tickers": [
     "NVDA",
@@ -30,6 +30,86 @@
   ],
   "status": "ALERT",
   "alerts": [
+    {
+      "ticker": "PLTR",
+      "type": "call",
+      "strike": 217.5,
+      "expiry": "2026-12-31",
+      "volume": 11604,
+      "openInterest": 895,
+      "vol_oi": 13,
+      "iv": 30,
+      "side_hint": "likely SELL",
+      "underlying": 214.8,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 46,
+        "confidence": 0.43,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
+      "ticker": "AMD",
+      "type": "call",
+      "strike": 485,
+      "expiry": "2026-12-30",
+      "volume": 8275,
+      "openInterest": 1328,
+      "vol_oi": 6.2,
+      "iv": 31.6,
+      "side_hint": "likely BUY",
+      "underlying": 482.77,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 76,
+        "confidence": 0.47,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
+      "ticker": "PLTR",
+      "type": "put",
+      "strike": 210,
+      "expiry": "2026-12-31",
+      "volume": 7057,
+      "openInterest": 778,
+      "vol_oi": 9.1,
+      "iv": 41.5,
+      "side_hint": "likely BUY",
+      "underlying": 214.8,
+      "jev": {
+        "action": "actionable",
+        "direction": "bearish",
+        "conviction": 64,
+        "confidence": 0.38,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 750,
+      "expiry": "2026-12-30",
+      "volume": 6626,
+      "openInterest": 1159,
+      "vol_oi": 5.7,
+      "iv": 43.4,
+      "side_hint": "likely BUY",
+      "underlying": 709.695,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 74,
+        "confidence": 0.42,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
     {
       "ticker": "AVGO",
       "type": "call",
@@ -111,6 +191,6 @@
       "flagged_date": "2026-12-30"
     }
   ],
-  "suppressedNoise": 6,
+  "suppressedNoise": 12,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
