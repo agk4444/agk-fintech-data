@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T16:58:50Z",
-  "lastScanAt": "2026-12-30T11:58:47-05:00",
+  "generatedAt": "2026-12-30T17:28:43Z",
+  "lastScanAt": "2026-12-30T12:28:40-05:00",
   "scanDate": "2026-12-30",
   "tickers": [
     "NVDA",
@@ -186,6 +186,26 @@
         "direction": "bearish",
         "conviction": 69,
         "confidence": 0.4,
+        "model": "jev-1.14.0"
+      },
+      "flagged_date": "2026-12-30"
+    },
+    {
+      "ticker": "MU",
+      "type": "call",
+      "strike": 702.5,
+      "expiry": "2026-12-30",
+      "volume": 10254,
+      "openInterest": 47,
+      "vol_oi": 218.2,
+      "iv": 18.5,
+      "side_hint": "likely BUY",
+      "underlying": 700.68,
+      "jev": {
+        "action": "actionable",
+        "direction": "bullish",
+        "conviction": 77,
+        "confidence": 0.41,
         "model": "jev-1.14.0"
       },
       "flagged_date": "2026-12-30"
@@ -491,6 +511,6 @@
       "flagged_date": "2026-12-30"
     }
   ],
-  "suppressedNoise": 27,
+  "suppressedNoise": 36,
   "source": "Yahoo Finance options chains, vol 5x+ open interest"
 }
